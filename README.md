@@ -4,3 +4,4 @@
 - [`day2/`](day2/) — Day 2 deliverables only (`AGENTS.md`, `docs/MRD.md`, and `DAY2_SUMMARY.md`).
 - [`day3/`](day3/) — Day 3 deliverables only (`docs/PRD.md` rewrite keeping every ID, traceability proof + `FR-16` break-on-purpose check, and `DAY3_SUMMARY.md`).
 - [`day4/`](day4/) — Day 4 deliverables only (`app/capacity.py` rebuilt for Lab 4, `scripts/pricing.py` with custom HA fixed cost, and `DAY4_SUMMARY.md`).
+- [`day5/`](day5/) — Day 5 deliverables only (`docs/adr/0008-shared-database-with-tenant-isolation.md` and `DAY5_SUMMARY.md`).
