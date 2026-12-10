@@ -7,3 +7,4 @@
 - [`day5/`](day5/) — Day 5 deliverables only (`docs/adr/0008-shared-database-with-tenant-isolation.md` and `DAY5_SUMMARY.md`).
 - [`day6/`](day6/) — Day 6 deliverables only (`app/config.py` and `app/ports.py` rebuilt for Lab 6, plus `DAY6_SUMMARY.md`).
 - [`day7/`](day7/) — Day 7 deliverables only (`app/db.py` and `app/repo.py` rebuilt for Lab 7, plus `DAY7_SUMMARY.md`).
+- [`day8/`](day8/) — Day 8 deliverables only (`app/security.py` rebuilt for Lab 8, plus `DAY8_SUMMARY.md`).
