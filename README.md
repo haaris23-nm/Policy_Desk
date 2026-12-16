@@ -11,3 +11,4 @@
 - [`day09/`](day09/) — Day 9 deliverables only (`app/chunking.py` and `app/ingest.py` rebuilt for Lab 9, `data/docs/acme/remote-work-policy.md`, plus `DAY9_SUMMARY.md`).
 - [`day10/`](day10/) — Day 10 deliverables only (`app/retrieval.py` and `app/evaluation.py` rebuilt for Lab 10, 9-question `tests/test_retrieval.py`, plus `DAY10_SUMMARY.md`).
 - [`day11/`](day11/) — Day 11 deliverables only (`app/resilience.py` rebuilt for Lab 11, degraded-mode & thinking-token notes, plus `DAY11_SUMMARY.md`).
+- [`day12/`](day12/) — Day 12 deliverables only (`app/guardrails.py` and `app/privacy.py` rebuilt for Lab 12, updated `docs/threat-model.md`, plus `DAY12_SUMMARY.md`).
