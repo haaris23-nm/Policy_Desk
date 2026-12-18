@@ -13,3 +13,4 @@
 - [`day11/`](day11/) — Day 11 deliverables only (`app/resilience.py` rebuilt for Lab 11, degraded-mode & thinking-token notes, plus `DAY11_SUMMARY.md`).
 - [`day12/`](day12/) — Day 12 deliverables only (`app/guardrails.py` and `app/privacy.py` rebuilt for Lab 12, updated `docs/threat-model.md`, plus `DAY12_SUMMARY.md`).
 - [`day13/`](day13/) — Day 13 deliverables only (`app/cache.py`, `app/cost.py`, and `app/rag.py` rebuilt for Lab 13, plus `DAY13_SUMMARY.md`).
+- [`day14/`](day14/) — Day 14 deliverables only (`app/ratelimit.py` and `app/main.py` rebuilt for Lab 14, plus `DAY14_SUMMARY.md`).
