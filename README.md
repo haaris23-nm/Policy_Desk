@@ -14,3 +14,4 @@
 - [`day12/`](day12/) — Day 12 deliverables only (`app/guardrails.py` and `app/privacy.py` rebuilt for Lab 12, updated `docs/threat-model.md`, plus `DAY12_SUMMARY.md`).
 - [`day13/`](day13/) — Day 13 deliverables only (`app/cache.py`, `app/cost.py`, and `app/rag.py` rebuilt for Lab 13, plus `DAY13_SUMMARY.md`).
 - [`day14/`](day14/) — Day 14 deliverables only (`app/ratelimit.py` and `app/main.py` rebuilt for Lab 14, plus `DAY14_SUMMARY.md`).
+- [`day15/`](day15/) — Day 15 deliverables only (`app/ml/triage.py` rebuilt for Lab 15, 20 fresh unseen tickets in `data/fresh_tickets.csv`, `scripts/evaluate_fresh.py`, plus `DAY15_SUMMARY.md`).
