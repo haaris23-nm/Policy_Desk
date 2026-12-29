@@ -19,3 +19,4 @@
 - [`day17/`](day17/) — Day 17 deliverables only (`app/mcp_server.py` rebuilt for Lab 17, plus `DAY17_SUMMARY.md`).
 - [`day18/`](day18/) — Day 18 deliverables only (`web/src/styles.css` rebuilt for Lab 18, plus `DAY18_SUMMARY.md`).
 - [`day19/`](day19/) — Day 19 deliverables only (`app/retention.py` rebuilt for Lab 19, draft `docs/privacy-policy-template.md`, draft `docs/terms-template.md`, marked `docs/checklist.md`, plus `DAY19_SUMMARY.md`).
+- [`day20/`](day20/) — Day 20 deliverables only (`app/jobs.py` and `app/worker.py` rebuilt for Lab 20, plus `DAY20_SUMMARY.md`).
